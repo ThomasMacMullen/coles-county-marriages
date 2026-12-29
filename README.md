@@ -10,7 +10,7 @@ The source indexes marriages twice, once by each spouse. Reciprocal entries prov
 
 ## Explore the project
 
-- [Search the marriage index](https://thomasmacmullen-dotcom.github.io/coles-county-marriages/)
+- [Search the marriage index](https://thomasmacmullen.github.io/coles-county-marriages/)
 - [Master CSV](data/coles_county_marriages_1831_1850_master.csv)
 - [Annual CSV files](data/annual/)
 - [Research methodology](research/)

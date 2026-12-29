@@ -6,7 +6,7 @@ version: "1.0"
 authors:
   - family-names: MacMullen
     given-names: Thomas
-repository-code: "https://github.com/thomasmacmullen-dotcom/coles-county-marriages"
+repository-code: "https://github.com/ThomasMacMullen/coles-county-marriages"
 keywords:
   - genealogy
   - digital humanities
